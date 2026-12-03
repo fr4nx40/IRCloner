@@ -1,6 +1,3 @@
-
-![IR Cloner Header Banner](media/images/splash.jpg)
-
 # IR Cloner for M5Stack Cardputer ADV
 
 An infrared remote capture, storage, and replay application for the M5Stack Cardputer ADV.
